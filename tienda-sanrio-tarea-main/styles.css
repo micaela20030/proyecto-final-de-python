@@ -1,0 +1,56 @@
+
+body {animation: cambio-color2 3s infinite;
+}
+
+
+@keyframes cambio-color2{
+
+    0%{color: rgb(255, 0, 0);
+    background-color: rgb(231, 121, 217);
+    
+    
+}
+    50%{color: rgb(17, 0, 255);
+    background-color: rgb(0, 195, 255);
+    
+           
+    }
+    100%{color: rgb(0, 0, 0);
+    background-color: rgb(174, 0, 255);
+    
+        
+
+    }
+
+}
+
+
+.juegos{
+    animation: cambio-color2 3s infinite;
+
+
+}
+@keyframes cambio-color2{
+
+    0%{color: rgb(255, 0, 0);
+    background-color: rgb(231, 121, 217);
+    
+    
+}
+    50%{color: rgb(17, 0, 255);
+    background-color: rgb(0, 195, 255);
+    
+           
+    }
+    100%{color: rgb(0, 0, 0);
+    background-color: rgb(174, 0, 255);
+    
+        
+
+    }
+
+}
+ 
+
+
+
